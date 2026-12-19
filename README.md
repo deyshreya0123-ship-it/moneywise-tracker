@@ -16,7 +16,9 @@ A browser-based tracker that helps students see where their pocket money goes an
 Open `index.html` in a browser. There is no login, server or build step. Use sample or fictional data only.
 
 ## Screenshots
-Add laptop and phone screenshots here.
+Live app: https://deyshreya0123-ship-it.github.io/moneywise-tracker/
+
+![MoneyWise](app.jpg)
 
 ## Tools used
 - Claude (AI assistant, by Anthropic)
